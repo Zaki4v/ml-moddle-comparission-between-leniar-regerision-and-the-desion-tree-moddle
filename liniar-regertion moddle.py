@@ -1,11 +1,7 @@
-"""
-Flower Classification with K-Nearest Neighbors (KNN) and Decision Tree
-Dataset: Scikit-learn Iris (built-in, no download needed)
-Full workflow: acquisition -> cleaning -> EDA -> split -> tuning -> evaluation -> analysis
-"""
+
 
 # ============================================================
-# 0. IMPORTS & GLOBAL SETTINGS
+#  IMPORTS & GLOBAL SETTINGS
 # ============================================================
 import os
 import time
@@ -51,7 +47,7 @@ def save_and_show(fig, filename):
 
 
 # ============================================================
-# 1. DATASET ACQUISITION & INSPECTION
+#  DATASET ACQUISITION & INSPECTION
 # ============================================================
 iris = load_iris(as_frame=True)
 df = iris.frame.copy()
@@ -67,7 +63,7 @@ print(df["target"].map(dict(enumerate(iris.target_names))).value_counts())
 
 
 # ============================================================
-# 2. DATA CLEANING & PREPROCESSING
+#  DATA CLEANING & PREPROCESSING
 # ============================================================
 print("\n" + "=" * 60)
 print("2. DATA CLEANING")
